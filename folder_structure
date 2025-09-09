@@ -1,0 +1,38 @@
+Directory structure:
+└── __pycache__/
+     └── app.cpython-312.pyc
+└── env
+     
+└── instance/
+     ├── todo.db
+     └── todos.db
+     Directory structure:
+└── maps_python/
+     ├── app.py
+     ├── data.csv
+     ├── db_operations.py
+     ├── LastWorkedFile.ipynb
+     ├── location.js
+     ├── locationbg.png
+     ├── price_prediction.ipynb
+     ├── tempCodeRunnerFile.py
+     ├── templates/
+     │    ├── afterlogin.html
+     │    ├── crime.png
+     │    ├── index.html
+     │    ├── location.html
+     │    ├── location.js
+     │    ├── locationbg.png
+     │    ├── login.html
+     │    ├── signup.html
+     │    └── style.css
+     └── __pycache__/
+          ├── custom_hashmap.cpython-312.pyc
+          └── db_operations.cpython-312.pyc
+        Directory structure:
+└── templates/
+     ├── base.html
+     ├── index.html
+     └── update.html
+└── app.py
+└── P1.py
